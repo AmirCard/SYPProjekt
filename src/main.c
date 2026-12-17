@@ -1,6 +1,4 @@
-#include <stdio.h>
-#include <stdlib.h>
-#include <ncurses.h>
+#include "include/lib.h"
 
 
 
